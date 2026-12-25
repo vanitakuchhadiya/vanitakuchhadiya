@@ -23,7 +23,7 @@
 
 ## 💫 About Me
 
-<img align="right" width="280" src="https://raw.githubusercontent.com/vanitakuchhadiya/vanitakuchhadiya/main/assets/about-me.png" alt="Developer Illustration" />
+<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding Animation" />
 
 I'm a Computer Science student at **Darshan University**, passionate about web development, programming and creating meaningful digital experiences.
 
