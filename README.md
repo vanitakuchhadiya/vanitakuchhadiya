@@ -247,9 +247,9 @@ Stay tuned for more! 🚀
 <br/><br/>
 
 ---
-<div align="left">
-## ✨ A Little More About Me
 
+## ✨ A Little More About Me
+<div align="left">
 
 - 💡 I enjoy learning by building projects.<br>
 - 🐛 I believe every bug is a lesson.
